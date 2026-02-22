@@ -1,72 +1,29 @@
-{
-    // Auto Save Configuration
-    "files.autoSave": "afterDelay",
-    "files.autoSaveDelay": 1000,
-    // Editor Appearance & Behavior
-    "editor.minimap.enabled": false,
-    "editor.wordWrap": "on",
-    "editor.renderWhitespace": "all",
-    "files.trimTrailingWhitespace": true,
-    "editor.formatOnSave": true,
-    "editor.formatOnPaste": true,
-    // File Management
-    "javascript.updateImportsOnFileMove.enabled": "always",
-    "typescript.updateImportsOnFileMove.enabled": "always",
-    // Import Organization
-    "editor.codeActionsOnSave": {
-        "source.organizeImports": true,
-        "source.fixAll": true
-    },
-    // Better Suggestions
-    "editor.suggestSelection": "first",
-    "editor.quickSuggestions": {
-        "other": true,
-        "comments": false,
-        "strings": true
-    },
-    "editor.snippetSuggestions": "inline",
-    // Terminal Integration
-    "terminal.integrated.fontSize": 13,
-    "terminal.integrated.cursorBlinking": true,
-    // Git Integration
-    "git.autofetch": true,
-    "git.confirmSync": false,
-    // Explorer Improvements
-    "explorer.confirmDelete": false,
-    "explorer.confirmDragAndDrop": false,
-    // Search Improvements
-    "search.exclude": {
-        "**/node_modules": true,
-        "**/bower_components": true,
-        "**/*.code-search": true,
-        "**/.*": true
-    },
-    // Files to always show/hide
-    "files.exclude": {
-        "**/.git": true,
-        "**/.DS_Store": true,
-        "**/Thumbs.db": true
-    },
-    // Editor Tab Improvements
-    "workbench.editor.enablePreview": false,
-    "workbench.editor.limit.enabled": true,
-    "workbench.editor.limit.value": 10,
-    // Zen Mode (for focused coding)
-    "zenMode.hideLineNumbers": false,
-    "zenMode.hideTabs": false,
-    // Bracket Pair Coloring (easier to read nested code)
-    "editor.bracketPairColorization.enabled": true,
-    "editor.guides.bracketPairs": true,
-    // JavaScript/HTML/CSS Specific
-    "javascript.suggest.autoImports": true,
-    "typescript.suggest.autoImports": true,
-    "html.autoClosingTags": true,
-    "javascript.autoClosingTags": true,
-    "typescript.autoClosingTags": true,
-    // Multi-cursor improvements
-    "editor.multiCursorModifier": "alt",
-    "editor.multiCursorMergeOverlapping": true,
-    // Smooth scrolling
-    "editor.smoothScrolling": true,
-    "editor.cursorSmoothCaretAnimation": "on"
-}
+# Configuration VS Code de l'équipe / Team VS Code Settings
+
+Ce dépôt contient la configuration partagée de Visual Studio Code pour notre équipe de développement.
+
+## 🇫🇷 Pourquoi cette configuration ?
+
+- **Cohérence** : Plus de débats sur le style de code
+- **Qualité** : Formatage automatique, suppression des espaces inutiles
+- **Productivité** : Raccourcis optimisés, sauvegarde automatique
+- **Lisibilité** : Couleurs des parenthèses, retour à la ligne automatique
+
+## 🇬🇧 Why this configuration?
+
+- **Consistency**: No more code style debates
+- **Quality**: Automatic formatting, trailing whitespace removal
+- **Productivity**: Optimized shortcuts, auto-save
+- **Readability**: Bracket colors, word wrap
+
+## 📦 Fichiers / Files
+
+- `settings.json` : Configuration VS Code
+- `extensions.txt` : Extensions recommandées
+
+## 🚀 Installation
+
+```bash
+git clone https://github.com/GUMP971/team-vscode-config.git
+cp team-vscode-config/settings.json ~/Library/Application\ Support/Code/User/
+cat team-vscode-config/extensions.txt | xargs -n 1 code --install-extension
